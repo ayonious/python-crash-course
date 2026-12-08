@@ -27,7 +27,11 @@ Learn Python basics in one place without jumping between online courses.
 
 - Understand arithmetic operators such as `//` (floor division) and `%` (remainder), comparisons, logical operators, assignment shortcuts, and common Python syntax symbols.
 
-## Chapter 5 · Classes and objects (`chapter-05-classes-and-objects/`)
+## Chapter 5 · Type hints (`chapter-05-type-hints/`)
+
+- Add types to variables, function parameters, return values, and collections to make code easier to understand and check.
+
+## Chapter 6 · Classes and objects (`chapter-06-classes-and-objects/`)
 
 - Create classes with `__init__`, methods, and instance vs class attributes (`class_basics.py`).
 - Protect an object's data with encapsulation: `_protected`, `__private`, and `@property` with validation (`encapsulation.py`).
@@ -36,10 +40,6 @@ Learn Python basics in one place without jumping between online courses.
 - Make objects work with `print`, `==`, `+`, `len`, `in` and `sorted` via special methods, plus `@classmethod` and `@staticmethod` (`special_methods.py`).
 - Write less boilerplate with `@dataclass` (`dataclasses_example.py`).
 
-## Chapter 6 · Data structures (`chapter-06-data-structures/`)
+## Chapter 7 · Data structures (`chapter-07-data-structures/`)
 
 - Explore lists, stacks, queues, linked lists, trees, priority queues, sets, and dictionaries in separate examples.
-
-## Chapter 7 · Type hints (`chapter-07-type-hints/`)
-
-- Add types to variables, function parameters, return values, and collections to make code easier to understand and check.
