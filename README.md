@@ -37,9 +37,5 @@ Learn Python basics in one place without jumping between online courses.
 
 ## Chapter 7 · Classes and objects (`chapter-07-classes-and-objects/`)
 
-- Create classes with `__init__`, methods, and instance vs class attributes (`class_basics.py`).
-- Protect an object's data with encapsulation: `_protected`, `__private`, and `@property` with validation (`encapsulation.py`).
-- Reuse code with inheritance, `super()`, and method overriding (`inheritance.py`).
-- Use polymorphism, duck typing, and abstract base classes (`polymorphism_and_abstraction.py`).
-- Make objects work with `print`, `==`, `+`, `len`, `in` and `sorted` via special methods, plus `@classmethod` and `@staticmethod` (`special_methods.py`).
-- Write less boilerplate with `@dataclass` (`dataclasses_example.py`).
+- Learn to create objects with attributes and methods in [basics.py](chapter-07-classes-and-objects/basics.py).
+- Compare instance attributes and shared class attributes in [class_attributes.py](chapter-07-classes-and-objects/class_attributes.py).
