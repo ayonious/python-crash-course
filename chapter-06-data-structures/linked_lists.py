@@ -11,5 +11,5 @@ first.next.next = Node("C")
 
 current = first
 while current is not None:
-    print(current.value)
+    print(current.value)  # A, B, C: one per line
     current = current.next

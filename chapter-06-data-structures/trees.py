@@ -13,4 +13,4 @@ def traverse_tree(node):
         print(node.value)
         traverse_tree(node.right)
 
-traverse_tree(tree)  # LeftA, A, rightA
+traverse_tree(tree)  # In-order (left, node, right): LeftA, A, rightA

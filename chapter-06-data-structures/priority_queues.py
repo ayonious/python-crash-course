@@ -8,4 +8,4 @@ heapq.heappush(tasks, (3, "write notes"))
 
 while tasks:
     priority, task = heapq.heappop(tasks)
-    print(priority, task)
+    print(priority, task)  # 1 fix urgent bug, 2 reply to email, 3 write notes: one per line
